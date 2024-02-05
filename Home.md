@@ -1,4 +1,4 @@
-Welcome to Trusted Firmware-A wiki!
+# Welcome to Trusted Firmware-A wiki!
 
 # Quick links
 
