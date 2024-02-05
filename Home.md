@@ -1,12 +1,8 @@
 # Welcome to Trusted Firmware-A wiki!
 
-# Quick links
+Trusted Firmware-A project development occurs on https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git/ and is mirrored to github.
 
-[TF-A landing page](https://www.trustedfirmware.org/projects/tf-a)
+Technical discussions can be made through the tf-a@lists.trustedfirmware.org
+and are archived at https://lists.trustedfirmware.org/archives/list/tf-a@lists.trustedfirmware.org/
 
-[TF-A Documentation](https://trustedfirmware-a.readthedocs.io/en/latest/)
-
-# Table of Contents
-
-## [Roadmap](https://github.com/TrustedFirmware-A/trusted-firmware-a/wiki/TF%E2%80%90A-Roadmap)
-
+Issues can be reported to https://github.com/TrustedFirmware-A/trusted-firmware-a/issues
