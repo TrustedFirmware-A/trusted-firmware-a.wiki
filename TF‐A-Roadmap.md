@@ -1,4 +1,4 @@
-If you are interested in collaborating on any of the roadmap features or other features, please mail [[ https://lists.trustedfirmware.org/mailman/listinfo/tf-a | TF-A mailing list ]].
+If you are interested in collaborating on any of the roadmap features or other features, please mail the [TF-A mailing list](mailto:tf-a@lists.trustedfirmware.org).
 
 Please note, this roadmap includes items for the TF-A related projects, TF-RMM and Hafnium.
 
