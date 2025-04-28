@@ -1,4 +1,5 @@
-![202503_TSC_TF-A_Presentation_Public_v2 0 copy](https://github.com/user-attachments/assets/1d7246d6-74aa-46b3-819e-cda082b76eee)
+
+![Screenshot 2025-04-28 at 15 12 48](https://github.com/user-attachments/assets/78a6d7fa-ed66-4f4c-a103-9ad7e1839651)
 
 If you are interested in collaborating on any of the roadmap features or other features, please mail the [TF-A mailing list](mailto:tf-a@lists.trustedfirmware.org).
 
