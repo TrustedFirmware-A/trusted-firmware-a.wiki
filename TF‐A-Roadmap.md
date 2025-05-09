@@ -1,5 +1,5 @@
 
-![Screenshot 2025-05-09 at 09 35 37](https://github.com/user-attachments/assets/14beb829-35eb-4e7b-91f1-2544c1918f89)
+![Screenshot 2025-05-09 at 09 36 53](https://github.com/user-attachments/assets/69e960ca-66ed-4df2-b6ad-71c3bce64cd4)
 
 If you are interested in collaborating on any of the roadmap features or other features, please mail the [TF-A mailing list](mailto:tf-a@lists.trustedfirmware.org).
 
