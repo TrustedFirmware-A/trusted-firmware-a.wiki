@@ -6,7 +6,7 @@ If you are interested in collaborating on any of the roadmap features or other f
 Please note, this roadmap includes items for the TF-A related projects, TF-RMM and Hafnium.
 
 **WARNING:**
-All dates are provisional and subject to change without notice. Items in Ongoing/Future section will be planned in detail and confirmed in due course.
+All dates are provisional and subject to change without notice. Items in Present/Future section will be planned in detail and confirmed in due course.
 ____________________________________________________________________________________________
 
 **TF-A Latest Release**
